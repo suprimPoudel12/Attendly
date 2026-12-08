@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Attendly</string>
+    <string name="foundation_subtitle">Native Android Foundation</string>
+    <string name="foundation_description">Kotlin, Jetpack Compose, Material 3, and single-activity architecture are configured and ready for upcoming features.</string>
+    <string name="foundation_status_badge">Offline Ready</string>
+    <string name="cd_attendly_emblem">Attendly emblem</string>
+</resources>

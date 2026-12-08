@@ -1,0 +1,6 @@
+{
+  "name": "Attendly",
+  "description": "Native Android foundation for Attendly built with Kotlin, Jetpack Compose, and Material 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
